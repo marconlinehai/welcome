@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Loading...</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body style="font-family:Arial;text-align:center;margin-top:50px;">
+
+  <h3>Please wait...</h3>
+
+  <script>
+    // Base64 encoded URL (https://newtes-delta.vercel.app)
+    const encodedUrl = "aHR0cHM6Ly9uZXd0ZXMtZGVsdGEudmVyY2VsLmFwcA==";
+
+    // Decode URL
+    const decodedUrl = atob(encodedUrl);
+
+    // Redirect
+    window.location.replace(decodedUrl);
+  </script>
+
+</body>
+</html>
